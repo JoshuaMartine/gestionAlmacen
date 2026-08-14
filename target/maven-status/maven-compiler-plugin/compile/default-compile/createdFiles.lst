@@ -1,0 +1,15 @@
+com\almacen\dao\ProductoDAO.class
+com\almacen\vista\GestorUsuariosView.class
+com\almacen\vista\GestorProductosView$2.class
+com\almacen\vista\GestorProductosView$1.class
+com\almacen\modelo\Usuario.class
+com\almacen\vista\GestorProductosView.class
+com\almacen\dao\UsuarioDAO.class
+com\almacen\vista\LoginView.class
+com\almacen\modelo\Producto.class
+com\almacen\vista\PrincipalView.class
+com\almacen\vista\RegistroView.class
+com\almacen\dao\OperacionesBase.class
+com\almacen\conexion\ConexionDB.class
+com\mycompany\sistemagestionalmacen\SistemaGestionAlmacen.class
+com\almacen\modelo\Entidad.class
